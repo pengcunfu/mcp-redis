@@ -1,0 +1,32 @@
+# 二进制文件
+mcp-redis
+mcp-redis.exe
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go 编译文件
+*.o
+*.a
+*.test
+*.out
+
+# Go 依赖
+vendor/
+
+# IDE 配置
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.log
+
+# 测试覆盖率
+*.coverprofile
+coverage.html
